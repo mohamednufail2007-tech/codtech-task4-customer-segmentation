@@ -1,0 +1,24 @@
+=== CUSTOMER SEGMENTATION (K-MEANS CLUSTERING) ===
+Total Customers: 300
+Optimal Clusters (by Silhouette Score): k = 5
+Best Silhouette Score: 0.6357
+
+--- Cluster Evaluation (k=2..10) ---
+k= 2 | Inertia= 361.15 | Silhouette=0.3825
+k= 3 | Inertia= 229.02 | Silhouette=0.4541
+k= 4 | Inertia= 118.29 | Silhouette=0.5561
+k= 5 | Inertia=  54.19 | Silhouette=0.6357
+k= 6 | Inertia=  46.61 | Silhouette=0.5683
+k= 7 | Inertia=  40.67 | Silhouette=0.5164
+k= 8 | Inertia=  37.55 | Silhouette=0.5210
+k= 9 | Inertia=  33.53 | Silhouette=0.4326
+k=10 | Inertia=  31.31 | Silhouette=0.4344
+
+--- Customer Segment Profiles ---
+                            Count  Avg_Age  Avg_Income_k  Avg_Spending_Score
+Cluster Segment                                                             
+0       Affluent / Careful     52     41.3          88.9                19.6
+1       Standard / Core        78     40.9          54.2                49.9
+2       Budget-Conscious       55     44.5          26.3                18.5
+3       VIP / High-Value       60     31.0          89.9                81.4
+4       Young / Impulsive      55     28.6          25.4                79.4

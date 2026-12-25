@@ -1,0 +1,301 @@
+CustomerID,Gender,Age,Annual_Income_k$,Spending_Score,Cluster,Segment
+204,Male,21,97,72,3,VIP / High-Value
+267,Male,46,96,38,0,Affluent / Careful
+153,Female,39,61,49,1,Standard / Core
+10,Male,43,21,26,2,Budget-Conscious
+234,Female,38,94,90,3,VIP / High-Value
+227,Male,53,91,85,3,VIP / High-Value
+197,Female,18,102,85,3,VIP / High-Value
+110,Female,39,28,64,4,Young / Impulsive
+6,Male,40,18,7,2,Budget-Conscious
+176,Male,44,52,60,1,Standard / Core
+238,Female,46,100,85,3,VIP / High-Value
+58,Female,21,22,92,4,Young / Impulsive
+219,Male,23,93,95,3,VIP / High-Value
+46,Male,63,27,17,2,Budget-Conscious
+183,Male,41,25,56,4,Young / Impulsive
+222,Female,36,87,99,3,VIP / High-Value
+290,Male,59,62,29,1,Standard / Core
+212,Female,24,109,86,3,VIP / High-Value
+149,Female,58,58,53,1,Standard / Core
+166,Male,25,59,45,1,Standard / Core
+79,Male,30,21,80,4,Young / Impulsive
+114,Female,38,49,53,1,Standard / Core
+250,Male,30,84,77,3,VIP / High-Value
+251,Male,26,95,14,0,Affluent / Careful
+105,Male,24,27,76,4,Young / Impulsive
+43,Male,28,22,12,2,Budget-Conscious
+282,Female,45,84,30,0,Affluent / Careful
+296,Male,34,82,21,0,Affluent / Careful
+158,Female,47,81,43,0,Affluent / Careful
+239,Male,37,101,86,3,VIP / High-Value
+18,Male,33,20,13,2,Budget-Conscious
+165,Female,48,47,49,1,Standard / Core
+34,Male,48,21,24,2,Budget-Conscious
+25,Female,30,23,18,2,Budget-Conscious
+216,Female,29,88,75,3,VIP / High-Value
+120,Female,36,58,43,1,Standard / Core
+8,Female,45,24,21,2,Budget-Conscious
+91,Male,36,36,90,4,Young / Impulsive
+47,Male,46,31,30,2,Budget-Conscious
+74,Female,18,22,76,4,Young / Impulsive
+94,Female,41,31,89,4,Young / Impulsive
+77,Male,18,20,55,4,Young / Impulsive
+287,Female,39,95,5,0,Affluent / Careful
+61,Male,19,27,68,4,Young / Impulsive
+78,Female,41,23,76,4,Young / Impulsive
+64,Male,18,27,82,4,Young / Impulsive
+235,Male,26,93,82,3,VIP / High-Value
+230,Female,33,75,76,3,VIP / High-Value
+112,Female,25,37,49,1,Standard / Core
+232,Female,24,79,79,3,VIP / High-Value
+181,Male,33,48,48,1,Standard / Core
+145,Female,38,52,52,1,Standard / Core
+240,Male,46,100,65,3,VIP / High-Value
+76,Female,32,25,91,4,Young / Impulsive
+298,Female,39,82,19,0,Affluent / Careful
+279,Female,42,76,18,0,Affluent / Careful
+98,Male,34,18,85,4,Young / Impulsive
+93,Male,25,25,94,4,Young / Impulsive
+193,Male,22,84,77,3,VIP / High-Value
+26,Male,35,24,24,2,Budget-Conscious
+233,Male,36,73,78,3,VIP / High-Value
+60,Female,32,27,71,4,Young / Impulsive
+7,Female,47,27,17,2,Budget-Conscious
+186,Female,47,59,43,1,Standard / Core
+174,Female,45,64,38,1,Standard / Core
+31,Female,49,39,24,2,Budget-Conscious
+23,Male,51,33,21,2,Budget-Conscious
+257,Female,43,104,19,0,Affluent / Careful
+57,Female,18,25,97,4,Young / Impulsive
+187,Male,37,49,52,1,Standard / Core
+109,Male,27,22,85,4,Young / Impulsive
+127,Female,25,66,52,1,Standard / Core
+231,Female,21,86,91,3,VIP / High-Value
+194,Female,39,76,84,3,VIP / High-Value
+130,Male,44,58,42,1,Standard / Core
+283,Female,31,95,17,0,Affluent / Careful
+83,Female,37,39,81,4,Young / Impulsive
+85,Male,28,19,64,4,Young / Impulsive
+67,Male,38,21,82,4,Young / Impulsive
+289,Male,38,84,20,0,Affluent / Careful
+164,Female,41,53,56,1,Standard / Core
+155,Female,40,66,44,1,Standard / Core
+20,Female,36,26,21,2,Budget-Conscious
+125,Male,50,66,62,1,Standard / Core
+80,Male,34,25,81,4,Young / Impulsive
+115,Male,37,50,55,1,Standard / Core
+119,Male,47,53,42,1,Standard / Core
+73,Male,42,22,77,4,Young / Impulsive
+16,Female,49,21,10,2,Budget-Conscious
+11,Male,35,31,26,2,Budget-Conscious
+195,Male,33,113,77,3,VIP / High-Value
+102,Male,34,23,87,4,Young / Impulsive
+69,Male,18,17,74,4,Young / Impulsive
+225,Male,48,99,81,3,VIP / High-Value
+38,Female,44,21,17,2,Budget-Conscious
+17,Male,60,28,11,2,Budget-Conscious
+180,Female,42,64,41,1,Standard / Core
+148,Female,18,45,55,1,Standard / Core
+275,Male,38,105,30,0,Affluent / Careful
+68,Female,32,24,68,4,Young / Impulsive
+229,Female,19,86,90,3,VIP / High-Value
+70,Male,29,22,80,4,Young / Impulsive
+32,Female,35,24,16,2,Budget-Conscious
+184,Male,25,50,66,1,Standard / Core
+266,Female,47,83,19,0,Affluent / Careful
+226,Female,26,88,83,3,VIP / High-Value
+141,Female,45,39,52,1,Standard / Core
+19,Female,39,31,24,2,Budget-Conscious
+182,Female,39,40,41,1,Standard / Core
+97,Female,28,25,82,4,Young / Impulsive
+133,Female,34,56,37,1,Standard / Core
+263,Male,53,98,22,0,Affluent / Careful
+87,Male,18,43,75,4,Young / Impulsive
+249,Male,36,73,78,3,VIP / High-Value
+246,Male,30,103,76,3,VIP / High-Value
+117,Male,44,48,57,1,Standard / Core
+147,Male,32,66,56,1,Standard / Core
+293,Female,20,101,29,0,Affluent / Careful
+198,Female,32,77,78,3,VIP / High-Value
+207,Female,35,67,82,3,VIP / High-Value
+56,Male,25,34,77,4,Young / Impulsive
+173,Female,48,52,52,1,Standard / Core
+185,Male,26,79,41,0,Affluent / Careful
+168,Female,38,62,52,1,Standard / Core
+140,Female,42,47,43,1,Standard / Core
+254,Female,35,98,10,0,Affluent / Careful
+39,Female,56,21,19,2,Budget-Conscious
+126,Male,46,52,51,1,Standard / Core
+196,Female,18,109,76,3,VIP / High-Value
+284,Male,46,92,16,0,Affluent / Careful
+138,Female,57,55,44,1,Standard / Core
+113,Female,29,64,56,1,Standard / Core
+169,Male,60,66,38,1,Standard / Core
+118,Male,24,59,63,1,Standard / Core
+278,Male,42,75,13,0,Affluent / Careful
+272,Male,54,97,19,0,Affluent / Careful
+156,Female,31,44,42,1,Standard / Core
+177,Female,54,35,48,1,Standard / Core
+179,Female,25,69,31,0,Affluent / Careful
+3,Female,39,31,32,2,Budget-Conscious
+116,Female,50,44,44,1,Standard / Core
+144,Female,37,50,49,1,Standard / Core
+178,Female,39,40,53,1,Standard / Core
+121,Female,55,59,61,1,Standard / Core
+211,Male,18,108,58,3,VIP / High-Value
+261,Female,46,89,22,0,Affluent / Careful
+128,Male,47,59,63,1,Standard / Core
+75,Female,20,15,79,4,Young / Impulsive
+30,Male,70,29,10,2,Budget-Conscious
+84,Male,28,18,94,4,Young / Impulsive
+270,Male,27,96,19,0,Affluent / Careful
+108,Female,21,26,94,4,Young / Impulsive
+224,Female,31,110,98,3,VIP / High-Value
+159,Female,27,57,49,1,Standard / Core
+281,Male,37,85,22,0,Affluent / Careful
+247,Female,51,101,89,3,VIP / High-Value
+223,Male,33,87,82,3,VIP / High-Value
+66,Female,29,37,86,4,Young / Impulsive
+199,Female,30,98,84,3,VIP / High-Value
+86,Female,29,37,86,4,Young / Impulsive
+214,Male,28,91,72,3,VIP / High-Value
+160,Male,49,69,53,1,Standard / Core
+13,Male,47,26,16,2,Budget-Conscious
+36,Female,41,33,25,2,Budget-Conscious
+29,Male,65,28,17,2,Budget-Conscious
+143,Female,47,44,48,1,Standard / Core
+285,Female,41,92,9,0,Affluent / Careful
+255,Female,41,106,26,0,Affluent / Careful
+171,Female,59,52,52,1,Standard / Core
+52,Female,38,30,12,2,Budget-Conscious
+96,Female,18,24,94,4,Young / Impulsive
+209,Male,28,81,81,3,VIP / High-Value
+248,Female,30,86,70,3,VIP / High-Value
+42,Female,35,29,9,2,Budget-Conscious
+90,Male,30,28,75,4,Young / Impulsive
+245,Male,26,93,83,3,VIP / High-Value
+137,Female,36,58,31,1,Standard / Core
+27,Female,48,29,15,2,Budget-Conscious
+294,Female,32,102,20,0,Affluent / Careful
+142,Female,36,34,49,1,Standard / Core
+201,Female,32,93,72,3,VIP / High-Value
+1,Female,49,28,15,2,Budget-Conscious
+269,Female,48,92,30,0,Affluent / Careful
+273,Female,49,93,22,0,Affluent / Careful
+101,Female,35,27,72,4,Young / Impulsive
+260,Female,57,97,14,0,Affluent / Careful
+256,Female,49,110,24,0,Affluent / Careful
+172,Male,31,60,43,1,Standard / Core
+99,Male,26,25,75,4,Young / Impulsive
+37,Female,39,25,19,2,Budget-Conscious
+62,Male,18,19,89,4,Young / Impulsive
+151,Female,38,52,52,1,Standard / Core
+237,Male,44,87,82,3,VIP / High-Value
+203,Female,41,96,95,3,VIP / High-Value
+243,Female,23,75,69,3,VIP / High-Value
+12,Male,47,31,17,2,Budget-Conscious
+297,Female,55,94,18,0,Affluent / Careful
+268,Female,30,88,7,0,Affluent / Careful
+28,Female,53,28,17,2,Budget-Conscious
+220,Male,37,89,99,3,VIP / High-Value
+5,Female,46,15,28,2,Budget-Conscious
+123,Male,36,52,61,1,Standard / Core
+33,Male,24,23,20,2,Budget-Conscious
+205,Female,20,96,63,3,VIP / High-Value
+163,Female,39,54,57,1,Standard / Core
+210,Male,18,73,93,3,VIP / High-Value
+286,Female,34,93,16,0,Affluent / Careful
+139,Female,38,58,37,1,Standard / Core
+63,Female,26,27,80,4,Young / Impulsive
+136,Female,44,47,59,1,Standard / Core
+129,Female,32,54,47,1,Standard / Core
+291,Female,40,88,40,0,Affluent / Careful
+9,Female,61,26,25,2,Budget-Conscious
+71,Male,27,28,78,4,Young / Impulsive
+265,Male,47,79,16,0,Affluent / Careful
+65,Male,19,41,62,1,Standard / Core
+45,Female,44,27,13,2,Budget-Conscious
+280,Male,52,89,9,0,Affluent / Careful
+157,Female,48,55,40,1,Standard / Core
+41,Female,43,30,8,2,Budget-Conscious
+124,Male,47,40,46,1,Standard / Core
+276,Female,29,82,14,0,Affluent / Careful
+217,Female,42,90,74,3,VIP / High-Value
+154,Male,39,52,48,1,Standard / Core
+24,Female,43,25,25,2,Budget-Conscious
+262,Female,51,90,10,0,Affluent / Careful
+111,Female,60,54,51,1,Standard / Core
+82,Female,34,17,62,4,Young / Impulsive
+208,Female,44,89,82,3,VIP / High-Value
+213,Female,26,104,96,3,VIP / High-Value
+40,Male,47,30,7,2,Budget-Conscious
+241,Female,18,88,88,3,VIP / High-Value
+292,Female,39,88,13,0,Affluent / Careful
+259,Female,53,92,11,0,Affluent / Careful
+200,Female,31,96,84,3,VIP / High-Value
+15,Female,53,29,18,2,Budget-Conscious
+48,Male,55,27,17,2,Budget-Conscious
+95,Female,19,29,82,4,Young / Impulsive
+264,Female,52,87,8,0,Affluent / Careful
+228,Female,30,89,99,3,VIP / High-Value
+274,Female,56,73,17,0,Affluent / Careful
+202,Male,34,103,78,3,VIP / High-Value
+162,Female,44,61,44,1,Standard / Core
+44,Male,40,27,23,2,Budget-Conscious
+218,Male,25,75,79,3,VIP / High-Value
+146,Female,56,74,42,1,Standard / Core
+191,Female,32,77,84,3,VIP / High-Value
+221,Male,18,72,79,3,VIP / High-Value
+252,Female,48,84,24,0,Affluent / Careful
+4,Female,31,32,13,2,Budget-Conscious
+106,Male,18,28,89,4,Young / Impulsive
+54,Female,37,24,27,2,Budget-Conscious
+134,Female,29,57,55,1,Standard / Core
+2,Male,47,20,18,2,Budget-Conscious
+132,Female,46,76,54,1,Standard / Core
+104,Female,49,32,85,4,Young / Impulsive
+50,Female,33,26,13,2,Budget-Conscious
+81,Female,20,15,75,4,Young / Impulsive
+206,Female,21,92,65,3,VIP / High-Value
+35,Female,37,30,24,2,Budget-Conscious
+92,Male,18,20,83,4,Young / Impulsive
+53,Female,66,17,17,2,Budget-Conscious
+242,Male,29,78,73,3,VIP / High-Value
+14,Male,59,33,27,2,Budget-Conscious
+89,Male,24,24,69,4,Young / Impulsive
+167,Female,44,46,54,1,Standard / Core
+295,Male,38,90,17,0,Affluent / Careful
+135,Male,49,66,46,1,Standard / Core
+288,Male,39,63,11,0,Affluent / Careful
+244,Female,33,92,81,3,VIP / High-Value
+55,Male,53,23,6,2,Budget-Conscious
+51,Male,35,28,18,2,Budget-Conscious
+175,Female,33,37,61,1,Standard / Core
+190,Male,45,52,52,1,Standard / Core
+299,Female,54,88,15,0,Affluent / Careful
+188,Male,18,60,63,1,Standard / Core
+170,Female,40,59,49,1,Standard / Core
+59,Female,41,25,81,4,Young / Impulsive
+49,Female,40,30,26,2,Budget-Conscious
+236,Female,42,67,85,3,VIP / High-Value
+253,Male,38,82,23,0,Affluent / Careful
+22,Female,31,22,17,2,Budget-Conscious
+161,Male,63,56,50,1,Standard / Core
+277,Male,39,68,27,0,Affluent / Careful
+192,Female,35,88,80,3,VIP / High-Value
+258,Male,34,87,12,0,Affluent / Careful
+150,Female,67,51,54,1,Standard / Core
+131,Male,28,75,46,1,Standard / Core
+152,Female,23,57,66,1,Standard / Core
+100,Male,39,24,79,4,Young / Impulsive
+88,Female,25,19,77,4,Young / Impulsive
+215,Female,32,104,79,3,VIP / High-Value
+122,Male,36,68,48,1,Standard / Core
+300,Male,42,100,7,0,Affluent / Careful
+21,Male,41,25,26,2,Budget-Conscious
+189,Female,50,39,40,1,Standard / Core
+72,Female,30,33,75,4,Young / Impulsive
+107,Male,42,26,85,4,Young / Impulsive
+271,Male,33,84,21,0,Affluent / Careful
+103,Female,32,29,67,4,Young / Impulsive
